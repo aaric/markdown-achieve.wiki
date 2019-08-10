@@ -1,4 +1,4 @@
-Welcome to the markdown-achieve wiki!
+Welcome to the markdown achieve wiki!
 
 ## Getting Started
 - [Getting One Link](https://github.com/aaric/markdown-achieve/wiki/Getting-Started "Test Page")
