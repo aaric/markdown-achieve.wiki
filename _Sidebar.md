@@ -1,3 +1,6 @@
+## Home
+- [Home Link](https://github.com/aaric/markdown-achieve/wiki/Home "Test Page")
+
 ## Getting Started
 - [Getting One Link](https://github.com/aaric/markdown-achieve/wiki/Getting-Started "Test Page")
 - [Getting Two Link](https://github.com/aaric/markdown-achieve/wiki/Getting-Started "Test Page")
