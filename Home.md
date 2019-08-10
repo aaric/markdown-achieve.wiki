@@ -1,5 +1,7 @@
 > Welcome to the markdown achieve wiki!
 
+![Github](https://github.com/aaric/markdown-achieve/raw/master/github.png "Github Logo")
+
 ## Getting Started
 - [Getting One Link](https://github.com/aaric/markdown-achieve/wiki/Getting-Started#getting-one-link "Test Page")
 - [Getting Two Link](https://github.com/aaric/markdown-achieve/wiki/Getting-Started#getting-two-link "Test Page")
